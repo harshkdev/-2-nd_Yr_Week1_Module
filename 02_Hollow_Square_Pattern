@@ -1,0 +1,28 @@
+#include <stdio.h>
+
+int main() {
+
+    // Declaring variables
+    int row, col;
+    int n = 5;
+
+    // Loop for rows
+    for (row = 1; row <= n; row++) {
+
+        // Loop for columns
+        for (col = 1; col <= n; col++) {
+
+            // Condition for printing stars
+            if (row == 1 || row == n || col == 1 || col == n) {
+                printf("* ");
+            } else {
+                printf("  ");
+            }
+        }
+
+        // Shift to the next line
+        printf("\n");
+    }
+
+    return 0;
+}

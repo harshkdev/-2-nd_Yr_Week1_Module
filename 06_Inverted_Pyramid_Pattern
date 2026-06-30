@@ -1,0 +1,29 @@
+#include <stdio.h>
+
+int main() {
+
+    // Inverted Pyramid Pattern
+
+    // Declaring variables
+    int n = 5;
+    int row, col;
+
+    // Loop for rows
+    for (row = 1; row <= n; row++) {
+
+        // Loop for spaces
+        for (col = 1; col <= row - 1; col++) {
+            printf("  ");
+        }
+
+        // Loop for stars
+        for (col = 1; col <= 2 * (n - row) + 1; col++) {
+            printf("* ");
+        }
+
+        // Shift to the next line
+        printf("\n");
+    }
+
+    return 0;
+}
